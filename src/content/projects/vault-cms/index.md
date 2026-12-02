@@ -57,7 +57,6 @@ Optimized for Starlight and other documentation-focused Astro themes.
 
 ### Content Organization
 - **Property Over Filename**: Use `title` property as primary identifier instead of filename
-- **Tag Wrangler**: Bulk tag management and organization
 
 ### Writing & Editing
 - **Editing Toolbar**: Microsoft Word-style toolbar for markdown editing
