@@ -681,7 +681,6 @@ Located in `src/content/.obsidian/plugins/`. The important ones for AI agents:
 | `property-over-file-name` | Use `title` frontmatter as primary identifier |
 | `bases-cms`, `home-base` | Obsidian Bases integration + homepage |
 | `image-manager` | Image insertion + optimization |
-| `tag-wrangler` | Renames tags across the vault |
 | `obsidian-git` | Commit + push from inside Obsidian |
 | `seo`, `omnisearch` | SEO checks, better search |
 

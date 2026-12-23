@@ -100,7 +100,6 @@ Community plugins enabled:
 - Oxygen Theme Settings
 - Property Over Filename
 - SEO
-- Tag Wrangler
 - UI Tweaker
 - Zen Mode
 
@@ -169,10 +168,6 @@ Quickly drag and drop image files, insert images with a command, or paste images
 You can also insert local images with a command - which get converted to local images by default.
 
 You can add a nice-looking banner on the top of any Markdown file, as long as a valid `image` property is defined. Matches the cover image used in the Bases CMS view by default.
-
-### Tag Wrangler
-
-Makes managing tabs more useful. Can easily bulk-rename tags or search your content by tags.
 
 ### Property Over File Name
 
